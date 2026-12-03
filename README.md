@@ -44,7 +44,9 @@ Connect to your Instance:
 
 # output
 <img width="1529" height="786" alt="image" src="https://github.com/user-attachments/assets/e5c27336-d0da-4afc-828e-059d39bf5192" />
-
+<img width="1535" height="743" alt="Screenshot 2026-12-03 091326" src="https://github.com/user-attachments/assets/a7716ae8-ce81-4a79-889c-5f2cfb0219bb" />
+<img width="1535" height="746" alt="Screenshot 2026-12-03 091543" src="https://github.com/user-attachments/assets/5583ac6e-193b-4c10-894e-aa78406b50fa" />
+<img width="1533" height="741" alt="Screenshot 2026-12-03 091758" src="https://github.com/user-attachments/assets/e221f1c6-8cb8-4573-a9ea-06f057913cd4" />
 
 
 # RESULT
